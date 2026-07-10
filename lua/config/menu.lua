@@ -30,6 +30,7 @@ return {
     { "🈺Toggle Demo Mode", function() require("lib.demomode").toggle() end },
     { "🤖💬CopilotChat", "CopilotChatToggle", {"ai"} },
     { "🤖💬Sidekick", function() require("sidekick.cli").toggle({ focus = true }) end, {"ai"} },
+    { "📝Toggle Markdown Preview", "Markview toggle", {"markdown"} },
   },
   prompt = "Menu",
   format_item = function(item)

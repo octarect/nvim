@@ -39,4 +39,14 @@ return {
       vim.g.vim_markdown_folding_disabled = 1
     end,
   },
+  {
+    "OXY2DEV/markview.nvim",
+    lazy = false,
+    ---@type markview.config
+    opts = {
+      preview = {
+        enable = false,
+      },
+    },
+  },
 }
