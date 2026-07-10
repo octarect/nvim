@@ -17,6 +17,9 @@ local packages = {
   {
     "folke/tokyonight.nvim",
   },
+  {
+    "loctvl842/monokai-pro.nvim",
+  },
 }
 
 for i, p in ipairs(packages) do
