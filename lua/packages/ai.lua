@@ -56,7 +56,7 @@ return {
     lazy = true,
     init = function()
       _G.sidekick_tool_name = (function()
-        local default_tool_name = "copilot"
+        local default_tool_name = "opencode"
 
         return function()
           local state = require("sidekick.cli.state").get({ started = true })[1]
