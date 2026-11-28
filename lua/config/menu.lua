@@ -30,7 +30,20 @@ return {
     { "🈺Toggle Demo Mode", function() require("lib.demomode").toggle() end },
     { "🤖💬CopilotChat", "CopilotChatToggle", {"ai"} },
     { "🤖💬Sidekick", function() require("sidekick.cli").toggle({ focus = true }) end, {"ai"} },
-    { "📝Toggle Markdown Preview", "Markview toggle", {"markdown"} },
+    { "📝Toggle Markdown Preview",
+      (function()
+        local started = false
+        return function()
+          if started then
+            vim.cmd("MarkdownPreviewStop")
+          else
+            vim.cmd("MarkdownPreview")
+          end
+          started = not started
+        end
+      end)(),
+      {"markdown"},
+    },
   },
   prompt = "Menu",
   format_item = function(item)

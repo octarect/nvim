@@ -40,13 +40,16 @@ return {
     end,
   },
   {
-    "OXY2DEV/markview.nvim",
-    lazy = false,
-    ---@type markview.config
-    opts = {
-      preview = {
-        enable = false,
-      },
-    },
-  },
+    "selimacerbas/markdown-preview.nvim",
+    dependencies = { "selimacerbas/live-server.nvim" },
+    config = function()
+      require("markdown_preview").setup({
+        instance_mode = "takeover",
+        port = 0,
+        open_browser = true,
+        default_theme = "light",
+        debounce_ms = 500,
+      })
+    end,
+  }
 }
